@@ -4,7 +4,7 @@
 
 A Pattern Recognition project that classifies fingerprint images into three pattern classes: **Arch, Loop, and Whorl**, with an interactive Streamlit dashboard.
 
-**🔗 Live demo:** PUT-YOUR-STREAMLIT-LINK-HERE
+**🔗 Live demo:** https://bur5ecuhymm4kevzkyzyhj.streamlit.app/
 
 ## Dashboard
 
