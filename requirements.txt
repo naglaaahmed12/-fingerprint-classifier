@@ -1,0 +1,8 @@
+streamlit
+kagglehub
+scikit-image
+scikit-learn
+opencv-python-headless
+numpy
+pandas
+matplotlib
