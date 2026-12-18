@@ -1,16 +1,10 @@
 # 🖐️ Fingerprint Pattern Classification
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](PUT-YOUR-STREAMLIT-LINK-HERE)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://bur5ecuhymm4kevzkyzyhj.streamlit.app/)
 
 A Pattern Recognition project that classifies fingerprint images into three pattern classes: **Arch, Loop, and Whorl**, with an interactive Streamlit dashboard.
 
 **🔗 Live demo:** https://bur5ecuhymm4kevzkyzyhj.streamlit.app/
-
-## Dashboard
-
-| Predict | Evaluation | K-Means |
-|---|---|---|
-| ![Predict](screenshots/predict.png) | ![Evaluation](screenshots/evaluation.png) | ![K-Means](screenshots/kmeans.png) |
 
 ## Features
 - **Predict:** upload a fingerprint image or pick a random test image, then classify it with SVM or KNN.
